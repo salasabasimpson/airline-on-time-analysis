@@ -14,7 +14,7 @@
 - **Passenger groups make no difference.** Female 33.2% vs male 33.4%; every age group falls between 33.0% and 33.6%.
 - **Conclusion:** the problem is system-wide, so fixing one month or one region will not solve it.
 
-| On-time rate by month | On-time rate by continent |
+| Flight status by month (Excel PivotTable) | Flight status by continent (Excel PivotTable) |
 |---|---|
 | ![By month](images/02_on_time_by_month.png) | ![By continent](images/03_on_time_by_continent.png) |
 
@@ -47,13 +47,15 @@
 1. **Excel** ([`excel/Airline_Excel_Analysis.xlsx`](excel/Airline_Excel_Analysis.xlsx)): explored columns, checked blanks (Go To Special), removed duplicates, sorted ages, built PivotTables of flight status by month, continent and gender as % of row totals, and charted them.
 2. **Storyboard:** planned the story (question, data, findings, recommendations) before building any chart. See [`docs/Storyboard.pptx`](docs/Storyboard.pptx).
 
+![Storyboard](images/04_storyboard.png)
+
 ## Repository structure
 
 ```
 airline-on-time-analysis/
 ├── data/raw/AirlineDataset_original.xlsx   # original dataset as received
 ├── excel/Airline_Excel_Analysis.xlsx       # my Excel analysis: PivotTables and charts
-├── images/                                 # charts used in this README
+├── images/                                 # Excel charts and storyboard used in this README
 └── docs/                                   # written report, storyboard, data dictionary
 ```
 
