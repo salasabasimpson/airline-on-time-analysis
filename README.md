@@ -1,10 +1,10 @@
 # Airline On-Time Performance Analysis (2022)
 
-**Question:** Which month, airport location or passenger group has more on-time flights?
-**Audience:** An airline operations manager deciding where to focus improvement efforts.
+**Question:** Which month, airport location or passenger group has more on-time flights?  
+**Audience:** An airline operations manager deciding where to focus improvement efforts.  
 **Tools:** Excel (PivotTables, data cleaning, charts), storyboarding · Power BI dashboard in progress
 
-![Flight status 2022](images/01_flight_status.png)
+![Storyboard](images/04_storyboard.png)
 
 ## Key findings
 
@@ -47,7 +47,7 @@
 1. **Excel** ([`excel/Airline_Excel_Analysis.xlsx`](excel/Airline_Excel_Analysis.xlsx)): explored columns, checked blanks (Go To Special), removed duplicates, sorted ages, built PivotTables of flight status by month, continent and gender as % of row totals, and charted them.
 2. **Storyboard:** planned the story (question, data, findings, recommendations) before building any chart. See [`docs/Storyboard.pptx`](docs/Storyboard.pptx).
 
-![Storyboard](images/04_storyboard.png)
+![Flight status 2022](images/01_flight_status.png)
 
 ## Repository structure
 
